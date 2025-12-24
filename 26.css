@@ -1,0 +1,134 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.nav{
+    position: relative;
+    padding: auto;
+    
+    font-size: 2rem;
+    
+}
+a{
+    color: azure;
+}
+#navlist{
+    color: white;
+
+    list-style: none;
+
+    width: 100vw;
+    min-height:80px;
+
+    background-image: linear-gradient(to right, #2363c2, #008cd5, #00afd1, #45cdc4, #a1e7bf);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding-left: 15px;
+    padding-right: 15px;
+    overflow: hidden;
+ 
+}
+
+#navi{
+    display: flex;
+    gap: 30px;
+}
+
+.r{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    min-height: 100px;
+    border: solid 2px black;
+    box-shadow: 2px 2px 10px black;
+
+}
+.items{
+    width: 70%;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 40px;
+    border: solid 2px black;
+    box-shadow: 2px 2px 10px black;
+}
+
+.content{
+    margin: 40px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    border: solid 2px black ;
+    border-radius: 10px;
+     box-shadow: 2px 2px 10px black;
+}
+
+.lb{
+    
+    display: flex;
+    font-size: 1.4rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rb img{
+    border-radius: 30px;
+    width: 200px;
+    height: 400px;
+    transition: all 1.5s linear 0s;
+    box-shadow: 2px 2px 10px black;
+}
+.rb:hover{
+    transform: scale(1.1);
+}
+.rb{
+    position: relative;
+
+}
+
+.rb .over{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color:rgba(128, 128, 128, 0.384);
+    border-radius:10px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: all 0.3s linear 0s ;
+}
+
+.rb .over:hover{
+    opacity: 1;
+}
+
+.rb .over span{
+    color: azure;
+}
+.foot{
+    background-image: linear-gradient(to right, #2363c2, #008cd5, #00afd1, #45cdc4, #a1e7bf);
+    text-align: center;
+    font-size: 1.5rem;
+    color: white;
+    width: 100vw;
+    min-height: 40px;
+    padding: auto;
+    margin: auto;
+}
+
+
+
+
+

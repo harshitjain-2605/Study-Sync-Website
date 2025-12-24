@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --custom-width:200px;
+            --primary-color:red;
+        }
+        .container{
+            background-color: beige ;
+            height: 1600px;
+            border: solid 2px black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .rox{
+            height: 400px;
+            width: 400px;
+            border: 2px black solid;
+            overflow: auto;
+            background-color:burlywood;
+            box-shadow: 10px 10px 20px red;
+            /* box-shadow: 10px 10px 20px 40px red; */
+            /* box-shadow: inset 10px 10px red; */
+            box-shadow: 10px 10px var(--primary-color), 20px 20px gold;
+        }
+        #head1{
+            text-shadow: 2px 3px 2px white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+
+        <div class="rox">
+            <img src="3.jpg" alt="yo" height="250" width="250">
+            <h2 id="head1">Wednesday</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum, impedit! Rem ea, suscipit, facere adipisci vero ipsa, repellendus optio dignissimos dolorum voluptatum voluptas rerum at.</p>
+        </div>
+    </div>
+</body>
+</html>
